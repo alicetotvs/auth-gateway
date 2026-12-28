@@ -18,6 +18,7 @@ func newProxy(cfg config) http.Handler {
 			slog.ErrorContext(r.Context(), "upstream request failed",
 				"method", r.Method,
 				"path", r.URL.Path,
+				"status", http.StatusBadGateway,
 				"error", err,
 			)
 			http.Error(w, "upstream service unavailable", http.StatusBadGateway)
