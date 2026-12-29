@@ -26,7 +26,7 @@ Configure the fixed upstream and its API key, then start the gateway:
 ```sh
 export UPSTREAM_URL="http://localhost:9000"
 export PLANETAPI_API_KEY="api-key"
-export LISTEN_ADDR=":8081" # optional; defaults to :8080
+export LISTEN_ADDR=":8080" # optional; defaults to :8081
 go run .
 ```
 
