@@ -13,6 +13,8 @@ import (
 )
 
 func main() {
+	slog.SetDefault(slog.New(slog.NewJSONHandler(os.Stdout, nil)))
+
 	cfg, err := loadConfig()
 	if err != nil {
 		slog.Error("invalid configuration", "error", err)
